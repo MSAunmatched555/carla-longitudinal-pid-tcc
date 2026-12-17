@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+controller_output/figures/
+controller_output/metrics_summary.csv
+controller_output/metrics_summary.md
+controller_output/pid_log.csv
+controller_output/*.png
+controller_output/trajectory.txt
